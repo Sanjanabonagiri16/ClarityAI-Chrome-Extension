@@ -1,0 +1,276 @@
+/* CSS Variables for theming */
+:root {
+    --primary-color: #3b82f6;
+    --secondary-color: #64748b;
+    --success-color: #10b981;
+    --danger-color: #ef4444;
+    --warning-color: #f59e0b;
+    
+    --bg-primary: #ffffff;
+    --bg-secondary: #f8fafc;
+    --bg-tertiary: #f1f5f9;
+    
+    --text-primary: #1e293b;
+    --text-secondary: #64748b;
+    --text-muted: #94a3b8;
+    
+    --border-color: #e2e8f0;
+    --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    
+    --radius: 8px;
+    --transition: all 0.2s ease;
+}
+
+/* Dark theme */
+[data-theme="dark"] {
+    --bg-primary: #1e293b;
+    --bg-secondary: #334155;
+    --bg-tertiary: #475569;
+    
+    --text-primary: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    
+    --border-color: #475569;
+}
+
+/* Popup Root */
+.popup-root {
+    background: #f7fafd;
+    min-width: 400px;
+    min-height: 600px;
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+}
+
+/* Header */
+.popup-header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border-radius: 0 0 18px 18px;
+    box-shadow: 0 2px 12px rgba(59,130,246,0.08);
+    padding: 24px 28px 18px 28px;
+    margin-bottom: 18px;
+    gap: 18px;
+}
+.header-logo {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: #fff;
+    object-fit: contain;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.header-texts {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 2px;
+}
+.popup-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #2563eb;
+    margin-bottom: 2px;
+    letter-spacing: 0.2px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.popup-subtitle {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #64748b;
+    margin-top: 0;
+    margin-bottom: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Card Container */
+.popup-card {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(59,130,246,0.10);
+    padding: 28px 24px 24px 24px;
+    width: 92%;
+    max-width: 480px;
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Tabs */
+.tab-nav {
+    display: flex;
+    gap: 0;
+    margin-bottom: 18px;
+    border-bottom: 1.5px solid #e2e8f0;
+}
+.tab-btn {
+    flex: 1;
+    padding: 12px 0;
+    background: none;
+    color: #2563eb;
+    border: none;
+    border-radius: 8px 8px 0 0;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.18s, color 0.18s;
+    position: relative;
+    z-index: 1;
+}
+.tab-btn.active {
+    color: #fff;
+    background: #2563eb;
+}
+.tab-btn:not(.active):hover {
+    background: #e0e7ef;
+    color: #2563eb;
+}
+
+/* Always-visible labels */
+.label {
+    display: block;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #64748b;
+    margin-bottom: 4px;
+    margin-top: 10px;
+}
+
+/* Inputs & Buttons */
+.input, .select, textarea.input {
+    border-radius: 8px;
+    border: 1.5px solid #e2e8f0;
+    padding: 12px 14px;
+    font-size: 1rem;
+    margin-bottom: 12px;
+    background: #f7fafd;
+    color: #1e293b;
+    transition: border 0.18s, box-shadow 0.18s, background 0.18s;
+}
+.input:focus, .select:focus, textarea.input:focus {
+    border-color: #2563eb;
+    background: #fff;
+    outline: none;
+}
+.btn {
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    background: linear-gradient(90deg, #3b82f6 0%, #06b6d4 100%);
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(59,130,246,0.10);
+    border: none;
+    padding: 12px 20px;
+    margin-bottom: 0;
+    transition: background 0.2s, box-shadow 0.2s, transform 0.12s;
+    cursor: pointer;
+}
+.btn:hover, .btn:focus {
+    background: linear-gradient(90deg, #2563eb 0%, #0ea5e9 100%);
+    box-shadow: 0 4px 16px rgba(59,130,246,0.15);
+    transform: translateY(-2px) scale(1.04);
+    outline: none;
+}
+.btn:active {
+    background: linear-gradient(90deg, #1d4ed8 0%, #0e7490 100%);
+    transform: scale(0.98);
+}
+.btn-small {
+    padding: 6px 12px;
+    font-size: 0.9rem;
+}
+.btn-success {
+    background: linear-gradient(90deg, #10b981 0%, #3b82f6 100%);
+}
+.btn-danger {
+    background: linear-gradient(90deg, #ef4444 0%, #f59e0b 100%);
+}
+
+/* Result Section */
+.result-section {
+    border: 1.5px solid #e2e8f0;
+    background: #f7fafd;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(59,130,246,0.04);
+    padding: 18px 14px;
+}
+.result-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.result-header h3 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #2563eb;
+}
+.result-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+.btn, .btn-small {
+    margin-bottom: 8px;
+}
+.result-content {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 1rem;
+    color: #1e293b;
+    background: #fff;
+    border-radius: 8px;
+    padding: 18px;
+    margin-bottom: 8px;
+    box-shadow: 0 1px 4px rgba(59,130,246,0.04);
+}
+
+/* Footer */
+.popup-footer {
+    width: 100%;
+    text-align: center;
+    font-size: 0.95rem;
+    color: #64748b;
+    padding: 12px 0 8px 0;
+    background: none;
+    border-radius: 0 0 18px 18px;
+}
+
+/* General font harmony */
+body, .container {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #1e293b;
+}
+
+/* Ensure all icons and text are crisp and aligned */
+button, input, select, textarea {
+    vertical-align: middle;
+}
+
+/* Minimalism: Remove extra borders, keep only essentials */
+.api-section, .options-section, .action-section, .status-section, .result-section, .history-header {
+    background: none;
+    box-shadow: none;
+    border-radius: 0;
+    padding: 0;
+}
+
+/* Spacing for option groups */
+.option-group {
+    margin-bottom: 16px;
+} 

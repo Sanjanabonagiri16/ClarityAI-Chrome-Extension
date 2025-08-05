@@ -1,0 +1,42 @@
+{
+  "name": "ClarityAI-Chrome extension",
+  "version": "1.0.0",
+  "description": "A Chrome extension that uses AI to summarize and simplify web content",
+  "main": "popup.js",
+  "scripts": {
+    "build": "echo 'No build process needed for Chrome extension'",
+    "test": "echo 'No tests specified'",
+    "lint": "echo 'No linter configured'",
+    "package": "zip -r ai-web-simplifier.zip . -x '*.git*' 'node_modules/*' '*.DS_Store'",
+    "dev": "echo 'Load extension in Chrome with Developer mode enabled'"
+  },
+  "keywords": [
+    "chrome-extension",
+    "ai",
+    "openai",
+    "summarization",
+    "simplification",
+    "accessibility",
+    "productivity"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/ai-web-simplifier.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/ai-web-simplifier/issues"
+  },
+  "homepage": "https://github.com/your-username/ai-web-simplifier#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {},
+  "dependencies": {},
+  "manifest": {
+    "version": 3,
+    "name": "ClarityAI-Chrome extension",
+    "description": "Summarize and simplify web content using AI"
+  }
+} 
